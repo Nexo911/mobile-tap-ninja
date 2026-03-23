@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tap Ninja - Mobile Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header>
+      <h1>Tap Ninja</h1>
+      <p class="subtitle">Toca los orbes antes de que desaparezcan.</p>
+    </header>
+
+    <main>
+      <div id="game-area">
+        <div id="orb" class="hidden"></div>
+        <div id="countdown"></div>
+      </div>
+
+      <section class="hud">
+        <div class="hud-item">Puntaje: <span id="score">0</span></div>
+        <div class="hud-item">Tiempo: <span id="time">30</span>s</div>
+        <div class="hud-item">Mejor: <span id="best">0</span></div>
+      </section>
+
+      <button id="start-btn">▶ Empezar partida</button>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
